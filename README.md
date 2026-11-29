@@ -21,6 +21,10 @@ Passionate about understanding the logic, architecture and data behind software 
 
 ## Tools & Technologies
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,mysql,git,github,idea&theme=dark" alt="Technical skills"/>
+</p>
+
 | Category | Technologies |
 | :--- | :--- |
 | Languages | Java / SQL |
@@ -29,6 +33,17 @@ Passionate about understanding the logic, architecture and data behind software 
 | Business Intelligence | Power BI / Power Query / ETL / DAX |
 | Development Tools | IntelliJ IDEA / MySQL Workbench / Draw.io |
 | Version Control | Git / GitHub |
+
+
+## Career Goals
+
+- Grow as a Java back-end developer.
+- Build scalable and maintainable applications.
+- Develop REST APIs with Spring Boot.
+- Improve software architecture and database design skills.
+- Improve my technical English.
+- Seek internship opportunities in software development.
+
 
 ## Selected Projects
 
