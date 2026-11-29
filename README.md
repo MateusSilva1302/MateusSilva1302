@@ -1,5 +1,13 @@
 
+
 ![Mateus Nascimento | Java Back-end](./banner.png)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mateus-nascimento-106323263/">
+    <img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
 
 **Systems Analysis and Development Student | Java Back-end Development**
 
