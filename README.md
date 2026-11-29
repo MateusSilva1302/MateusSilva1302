@@ -1,5 +1,5 @@
 
-![Mateus Nascimento | Java Back-end](./banner.)
+![Mateus Nascimento | Java Back-end](./banner.png)
 
 **Systems Analysis and Development Student | Java Back-end Development**
 
