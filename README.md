@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**MateusSilva1302/MateusSilva1302** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Mateus Nascimento
 
-Here are some ideas to get you started:
+**Systems Analysis and Development Student | Java Back-end Development**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+Systems Analysis and Development student focused on Java back-end development, object-oriented programming and relational databases.
+
+Passionate about understanding the logic, architecture and data behind software applications. I believe in continuous learning through practical projects.
+
+**Currently:** developing and improving a School Management System using Java, MySQL and Power BI.
+
+## Tools & Technologies
+
+| Category | Technologies |
+| :--- | :--- |
+| Languages | Java / SQL |
+| Back-end | OOP / Service Layer / DAO / JDBC |
+| Databases | MySQL / Relational Database Design |
+| Business Intelligence | Power BI / Power Query / ETL / DAX |
+| Development Tools | IntelliJ IDEA / MySQL Workbench / Draw.io |
+| Version Control | Git / GitHub |
+
+## Selected Projects
+
+### [School Management System](https://github.com/MateusSilva1302/SistemaGestaoEscolar)
+
+An academic management application designed to manage students, teachers, subjects, classes and academic performance.
+
+Built with a layered architecture, business rules, data validation and MySQL database integration.
+
+`Java` `MySQL` `JDBC` `OOP` `DAO`
+
+### [Academic Performance Dashboard](https://github.com/MateusSilva1302/SistemaGestaoEscolar/tree/main/power-bi)
+
+Business Intelligence dashboards integrated with MySQL to monitor academic performance and support data-driven decisions.
+
+`Power BI` `MySQL` `ETL` `Power Query` `DAX`
+
+## Currently Learning
+
+- Java Back-end Development
+- Software Architecture
+- Relational Database Design
+- Technical English
+
+---
+
+*Building knowledge through code, practice and continuous improvement.*
